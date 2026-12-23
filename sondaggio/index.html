@@ -154,7 +154,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <script>
 /* Indirizzo del servizio che conta i voti. Vuoto = anteprima: il voto resta nel browser e non si mostrano risultati.
    POST {sondaggio, sala, film} e GET ?sondaggio=… rispondono {attore:{id:voti}, regista:{id:voti}} */
-var ENDPOINT = "";
+var ENDPOINT = "https://eastwood-voti.antoniodelprete-10.workers.dev/";
 var POLL = "eastwood-2026";
 /* Solo nell'anteprima: numeri di prova, dichiarati come tali. In pubblicazione resta spento */
 var DEMO = !ENDPOINT && window.__DEMO;

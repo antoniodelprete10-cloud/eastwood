@@ -5,9 +5,9 @@ Sondaggio interattivo Radar – QN: un voto per l'attore e uno per il regista
 - Pagina: https://antoniodelprete10-cloud.github.io/eastwood/sondaggio/
 - Dati delle schede: `data/film.csv` (separatore `;`)
 - Foto: `sondaggio/foto/`, icone dei premi: `sondaggio/icone/`
-- Servizio per contare i voti: `conteggio/` (Cloudflare Worker + D1), da attivare; l'indirizzo va in `ENDPOINT` dentro `sondaggio/index.html`
+- Servizio per contare i voti: `conteggio/` (Cloudflare Worker `eastwood-voti` + database D1 `eastwood`), indirizzo in `ENDPOINT` dentro `sondaggio/index.html`
 
-Finché `ENDPOINT` è vuoto i voti non vengono raccolti e non compare alcun risultato
+Se `ENDPOINT` è vuoto i voti non vengono raccolti e non compare alcun risultato
 
 ## Snippet per il CMS
 
