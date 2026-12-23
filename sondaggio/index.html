@@ -252,7 +252,7 @@ document.addEventListener("keydown",function(e){
 window.addEventListener("resize",function(){if(!panel.hidden&&window.innerWidth>559)panel.style.top="0px";if(!panel.hidden)screen_.style.minHeight=panel.offsetHeight+"px"});
 function start(d){films=d;if(DEMO)clock();$("note").textContent=(url?"Si vota una volta per sala":"Anteprima: i voti non vengono ancora raccolti"+(DEMO?" e le percentuali sono di prova":""));
  draw();Radar.onFirstView(hall,function(){setTimeout(function(){hall.classList.remove("closed")},250)});
- if(url)fetch(url+"?sondaggio="+POLL).then(function(r){return r.json()}).then(function(t){tot=t;clock();end()}).catch(function(){})}
+ if(url&&(votes.attore||votes.regista))fetch(url+"?sondaggio="+POLL).then(function(r){return r.json()}).then(function(t){tot=t;clock();end()}).catch(function(){})}
 if(window.__CSV)start(Radar.parseCSV(window.__CSV));else Radar.loadCSV("../data/film.csv").then(start).catch(function(e){Radar.fail($("end"),e)});
 })();
 </script>
